@@ -1,0 +1,51 @@
+{
+  "config": {
+    "run": {
+      "name": "wiki-toxic-distilbert-baseline",
+      "seed": 42,
+      "output_dir": "reports/runs"
+    },
+    "dataset": {
+      "adapter": "huggingface",
+      "train_path": null,
+      "validation_path": null,
+      "dataset_name": "OxAISH-AL-LLM/wiki_toxic",
+      "dataset_config": null,
+      "train_split": "balanced_train",
+      "validation_split": "validation",
+      "max_train_samples": 4096,
+      "max_validation_samples": 2048,
+      "text_column": "comment_text",
+      "label_column": "label",
+      "license": "CC0-1.0 as listed by the Hugging Face dataset repository; source-card provenance remains incomplete and is documented as a release limitation.",
+      "attribution": "OxAISH-AL-LLM/wiki_toxic, derived from the Jigsaw Toxic Comment Classification dataset; https://huggingface.co/datasets/OxAISH-AL-LLM/wiki_toxic"
+    },
+    "model": {
+      "base_model": "distilbert-base-uncased",
+      "max_length": 192,
+      "freeze_encoder": false
+    },
+    "training": {
+      "device": "cuda",
+      "learning_rate": 2e-05,
+      "batch_size": 16,
+      "epochs": 1,
+      "weight_decay": 0.01,
+      "fp16": true
+    },
+    "sweep": {}
+  },
+  "device": {
+    "requested": "cuda",
+    "selected": "cuda",
+    "cuda_available": true,
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 3080",
+    "memory_gib": 10.0
+  },
+  "label_to_id": {
+    "0": 0,
+    "1": 1
+  }
+}

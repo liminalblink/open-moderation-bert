@@ -1,12 +1,16 @@
 release:
-  name: pending
-  version: pending
+  name: wiki-toxic-distilbert-baseline
+  version: 0.1.0-candidate
   distribution_approved: false
-  source_training_run: pending
+  source_training_run: content-moderation-lab/wiki-toxic-distilbert-baseline-20260731T213623Z
 base_model:
-  identifier: pending
-  revision: pending
-  license: pending
-  attribution: pending
-datasets: []
+  identifier: distilbert/distilbert-base-uncased
+  revision: main
+  license: Apache-2.0
+  attribution: "Sanh et al., DistilBERT, 2019; https://huggingface.co/distilbert/distilbert-base-uncased"
+datasets:
+  - name: OxAISH-AL-LLM/wiki_toxic
+    source_url: https://huggingface.co/datasets/OxAISH-AL-LLM/wiki_toxic
+    license: CC0-1.0 as listed by the dataset repository
+    attribution: "OxAISH-AL-LLM/wiki_toxic; derived from the Jigsaw Toxic Comment Classification dataset."
 artifacts: []

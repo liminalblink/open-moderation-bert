@@ -1,0 +1,40 @@
+{
+  "trainer": {
+    "eval_loss": 0.2533794641494751,
+    "eval_accuracy": 0.9033203125,
+    "eval_f1": 0.6796116504854369,
+    "eval_precision": 0.5398457583547558,
+    "eval_recall": 0.9170305676855895,
+    "eval_runtime": 6.3019,
+    "eval_samples_per_second": 324.984,
+    "eval_steps_per_second": 20.311,
+    "epoch": 1.0
+  },
+  "classification": {
+    "0": {
+      "precision": 0.9885473176612417,
+      "recall": 0.9015942825728422,
+      "f1-score": 0.9430707303047728,
+      "support": 1819.0
+    },
+    "1": {
+      "precision": 0.5398457583547558,
+      "recall": 0.9170305676855895,
+      "f1-score": 0.6796116504854369,
+      "support": 229.0
+    },
+    "accuracy": 0.9033203125,
+    "macro avg": {
+      "precision": 0.7641965380079987,
+      "recall": 0.909312425129216,
+      "f1-score": 0.8113411903951049,
+      "support": 2048.0
+    },
+    "weighted avg": {
+      "precision": 0.9383751218208193,
+      "recall": 0.9033203125,
+      "f1-score": 0.9136116828054428,
+      "support": 2048.0
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 This repository is the release surface for an open text-classification moderation model. It will publish model cards, dataset and base-model attribution, reproducible evaluation summaries, checksums, and only those model weights whose upstream licenses allow redistribution.
 
-There are no released weights yet.
+There are no released weights yet. The repository contains one non-distributable CUDA baseline evaluation in `evaluation/wiki-toxic-distilbert-baseline-20260731T213623Z/`. Its documentation is useful for tracking progress, but the candidate does not meet the release bar.
 
 ## Relationship to Training
 
