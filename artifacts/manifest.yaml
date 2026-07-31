@@ -1,0 +1,12 @@
+release:
+  name: pending
+  version: pending
+  distribution_approved: false
+  source_training_run: pending
+base_model:
+  identifier: pending
+  revision: pending
+  license: pending
+  attribution: pending
+datasets: []
+artifacts: []
